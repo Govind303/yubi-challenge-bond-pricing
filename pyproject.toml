@@ -1,0 +1,11 @@
+[project]
+name = "bondpricer"
+version = "0.1.0"
+description = "Deterministic bond pricing engine - Yubi Engineering Campus Challenge, Problem 1"
+requires-python = ">=3.12,<3.13"
+dependencies = []          # runtime is standard library only, on purpose
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-q"

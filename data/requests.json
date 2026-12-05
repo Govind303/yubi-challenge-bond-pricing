@@ -1,0 +1,18 @@
+[
+  {"id": "r01", "bond_id": "SAMPLE-UST-2034", "settle": "2026-12-08", "mode": "yield", "value": 0.0425, "face": 1000000},
+  {"id": "r02", "bond_id": "SAMPLE-UST-2034", "settle": "2026-12-08", "mode": "price", "value": 94.5, "face": 5000000},
+  {"id": "r03", "bond_id": "SAMPLE-GSEC-2034", "settle": "2026-12-08", "mode": "yield", "value": 0.0715, "face": 10000000},
+  {"id": "r04", "bond_id": "SAMPLE-GSEC-2034", "settle": "2026-12-08", "mode": "curve", "value": 0, "face": 10000000},
+  {"id": "r05", "bond_id": "SAMPLE-CORP-2029", "settle": "2026-12-08", "mode": "price", "value": 99.25, "face": 2500000},
+  {"id": "r06", "bond_id": "SAMPLE-Q360-2028", "settle": "2026-12-08", "mode": "yield", "value": 0.0690, "face": 1000000},
+  {"id": "r07", "bond_id": "SAMPLE-GILT-2031", "settle": "2026-12-08", "mode": "yield", "value": 0.0475, "face": 1000000},
+  {"id": "r08", "bond_id": "SAMPLE-SHORTSTUB-2030", "settle": "2025-03-03", "mode": "yield", "value": 0.0600, "face": 1000000},
+  {"id": "r09", "bond_id": "SAMPLE-LONGSTUB-2030", "settle": "2025-03-03", "mode": "yield", "value": 0.0600, "face": 1000000},
+  {"id": "r10", "bond_id": "SAMPLE-ZERO-2027", "settle": "2026-12-08", "mode": "yield", "value": 0.0650, "face": 1000000},
+  {"id": "r11", "bond_id": "SAMPLE-MONTHLY-2029", "settle": "2026-12-08", "mode": "price", "value": 101.1, "face": 1000000, "comp": 12},
+  {"id": "r12", "bond_id": "SAMPLE-HY-2028", "settle": "2026-12-08", "mode": "price", "value": 103.4, "face": 1000000},
+  {"id": "r13", "bond_id": "SAMPLE-EXCEL-2017", "settle": "2008-02-15", "mode": "yield", "value": 0.065, "face": 1000000},
+  {"id": "r14", "bond_id": "SAMPLE-CORP-2029", "settle": "2029-06-30", "mode": "yield", "value": 0.05, "face": 1000000},
+  {"id": "bad1", "bond_id": "NOPE", "settle": "2026-12-08", "mode": "yield", "value": 0.05},
+  {"id": "bad2", "bond_id": "SAMPLE-UST-2034", "settle": "2026-12-08", "mode": "price", "value": -3}
+]
