@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
 **Candidate Name:** Govindaraj A
-**Institution & Roll Identifier:** College of Engineering Guindy, Anna University | [ROLL NUMBER]
-**GitHub Repository Link:** [REPO URL]
+**Institution & Roll Identifier:** College of Engineering Guindy, Anna University | 2023103522
+**GitHub Repository Link:** https://github.com/Govind303/yubi-challenge-bond-pricing
 **Target Commit Hash:** [SHA]
 
 ## 1. Problem Definition
